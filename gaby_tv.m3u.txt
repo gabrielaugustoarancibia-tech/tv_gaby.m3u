@@ -1,0 +1,34 @@
+#EXTM3U
+
+# --- TV ARGENTINA ---
+#EXTINF:-1 tvg-logo="" group-title="Argentina",TV Pública
+https://live-edge01.telecentro.net.ar/live/smil:tvpublica.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="Argentina",DeporTV
+https://5ca3e84a76d30.streamlock.net/deportv/deportv/playlist.m3u8
+
+#EXTINF:-1 group-title="Noticias",Canal 26
+https://live-edge01.telecentro.net.ar/live/smil:canal26.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="Noticias",Crónica TV
+https://live-edge01.telecentro.net.ar/live/smil:cronica.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="Noticias",C5N (alternativo)
+https://stream-01.nyc.aria.stream/c5n/playlist.m3u8
+
+#EXTINF:-1 group-title="Otros",Telemax
+https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/0/playlist.m3u8
+
+# --- INFANTIL / EDUCATIVO ---
+#EXTINF:-1 group-title="Infantil",Pakapaka
+https://5ca3e84a76d30.streamlock.net/pakapaka/pakapaka/playlist.m3u8
+
+#EXTINF:-1 group-title="Educativo",Encuentro
+https://5ca3e84a76d30.streamlock.net/encuentro/encuentro/playlist.m3u8
+
+# --- EXTRA LATAM (para sumar contenido) ---
+#EXTINF:-1 group-title="Latam",Telesur
+https://cdnesmain.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
+
+#EXTINF:-1 group-title="Latam",RTVE
+https://rtvelivestream.akamaized.net/rtvesec/la1/la1_main.m3u8
